@@ -10,7 +10,7 @@ The supplied video is a vertical 9:16 advert, approximately 40 seconds long. It 
 
 Upload the original video file to this repository using the filename:
 
-`Home-advert.mov`
+`Home-advert.mp4`
 
 Recommended repository structure:
 
@@ -20,7 +20,7 @@ Advert-home/
 └── Home-advert.mov
 ```
 
-Once uploaded, the video can be accessed from the repository and embedded or linked from the portfolio website.
+A web-ready MP4 copy has been prepared at 720 × 1280 (9:16), approximately 15 MB, to make browser upload easier. Upload that file to the repository using the filename `Home-advert.mp4`. Once uploaded, the video can be accessed from the repository and embedded or linked from the portfolio website. The binary video file has not yet been committed; the README and portfolio entry are in place.
 
 ## Intended Use
 
@@ -33,10 +33,10 @@ Once uploaded, the video can be accessed from the repository and embedded or lin
 
 | Property | Details |
 |---|---|
-| Format supplied | MOV |
+| Original upload | MOV |
 | Video codec | H.264 |
 | Audio codec | AAC |
-| Resolution | 1080 × 1920 |
+| Original resolution | 1080 × 1920 |
 | Orientation | Portrait / vertical (9:16) |
 | Duration | Approximately 40 seconds |
 
